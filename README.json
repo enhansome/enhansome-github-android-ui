@@ -19,7 +19,7 @@
             "open_issues": 11,
             "owner": "mikepenz",
             "repo": "MaterialDrawer",
-            "stars": 11641,
+            "stars": 11643,
             "topics": [
               "android",
               "android-development",
@@ -370,6 +370,38 @@
         },
         {
           "node_type": "item",
+          "title": "WheelView",
+          "description": "★462 - 基于ListView实现的Android滚轮控件",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "🔥 Customizable wheel picker for Android, written in Kotlin with a Java-friendly API: three skins, loop scrolling, linked wheels, unit labels and a picker dialog. minSdk 14.",
+            "homepage": null,
+            "id": 54467283,
+            "language": "Kotlin",
+            "license": "Apache-2.0",
+            "last_commit": "2026-11-16T07:23:16Z",
+            "open_issues": 1,
+            "owner": "venshine",
+            "repo": "WheelView",
+            "stars": 1063,
+            "topics": [
+              "android",
+              "android-library",
+              "android-wheel",
+              "android-wheelpicker",
+              "kotlin",
+              "picker",
+              "wheel",
+              "wheel-picker",
+              "wheels",
+              "wheelview"
+            ]
+          },
+          "first_seen": "2026-08-28T16:55:34.221Z"
+        },
+        {
+          "node_type": "item",
           "title": "CalendarListView",
           "description": "★766 - 可互动的ListView+CalendarView",
           "children": [],
@@ -386,38 +418,6 @@
             "repo": "CalendarListView",
             "stars": 1062,
             "topics": []
-          },
-          "first_seen": "2026-08-28T16:55:34.221Z"
-        },
-        {
-          "node_type": "item",
-          "title": "WheelView",
-          "description": "★462 - 基于ListView实现的Android滚轮控件",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "🔥 Customizable wheel picker for Android, written in Kotlin with a Java-friendly API: three skins, loop scrolling, linked wheels, unit labels and a picker dialog. minSdk 14.",
-            "homepage": null,
-            "id": 54467283,
-            "language": "Kotlin",
-            "license": "Apache-2.0",
-            "last_commit": "2026-11-16T07:23:16Z",
-            "open_issues": 1,
-            "owner": "venshine",
-            "repo": "WheelView",
-            "stars": 1062,
-            "topics": [
-              "android",
-              "android-library",
-              "android-wheel",
-              "android-wheelpicker",
-              "kotlin",
-              "picker",
-              "wheel",
-              "wheel-picker",
-              "wheels",
-              "wheelview"
-            ]
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
         },
@@ -3777,10 +3777,10 @@
             "language": null,
             "license": "Apache-2.0",
             "last_commit": "2026-10-23T02:18:57Z",
-            "open_issues": 430,
+            "open_issues": 428,
             "owner": "google",
             "repo": "material-design-icons",
-            "stars": 54375,
+            "stars": 54382,
             "topics": [
               "android",
               "icons",
@@ -8141,7 +8141,7 @@
             "open_issues": 340,
             "owner": "CymChad",
             "repo": "BaseRecyclerViewAdapterHelper",
-            "stars": 24554,
+            "stars": 24555,
             "topics": [
               "android",
               "android-library",
@@ -9077,7 +9077,7 @@
             "open_issues": 19,
             "owner": "truizlop",
             "repo": "SectionedRecyclerView",
-            "stars": 794,
+            "stars": 793,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -10519,7 +10519,7 @@
             "open_issues": 132,
             "owner": "google",
             "repo": "flexbox-layout",
-            "stars": 18262,
+            "stars": 18263,
             "topics": [
               "android",
               "android-library",
@@ -14881,8 +14881,8 @@
             "id": 36814724,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T00:37:00Z",
-            "open_issues": 43,
+            "last_commit": "2026-11-28T10:14:22Z",
+            "open_issues": 42,
             "owner": "AppIntro",
             "repo": "AppIntro",
             "stars": 10564,
@@ -15291,7 +15291,7 @@
             "open_issues": 698,
             "owner": "bumptech",
             "repo": "glide",
-            "stars": 35002,
+            "stars": 35001,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -15312,7 +15312,7 @@
             "open_issues": 232,
             "owner": "Baseflow",
             "repo": "PhotoView",
-            "stars": 18785,
+            "stars": 18786,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -15354,7 +15354,7 @@
             "open_issues": 266,
             "owner": "meta",
             "repo": "fresco",
-            "stars": 17165,
+            "stars": 17164,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -15484,7 +15484,7 @@
             "open_issues": 350,
             "owner": "Yalantis",
             "repo": "uCrop",
-            "stars": 12075,
+            "stars": 12076,
             "topics": [
               "android",
               "animation",
@@ -15542,7 +15542,7 @@
             "open_issues": 423,
             "owner": "crazycodeboy",
             "repo": "TakePhoto",
-            "stars": 7202,
+            "stars": 7203,
             "topics": [
               "android",
               "android-cropper",
@@ -16130,7 +16130,7 @@
             "open_issues": 91,
             "owner": "jkwiecien",
             "repo": "EasyImage",
-            "stars": 1780,
+            "stars": 1779,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -16177,7 +16177,7 @@
             "open_issues": 2,
             "owner": "chengdazhi",
             "repo": "StyleImageView",
-            "stars": 1436,
+            "stars": 1437,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -19237,7 +19237,7 @@
             "open_issues": 31,
             "owner": "splitwise",
             "repo": "TokenAutoComplete",
-            "stars": 1308,
+            "stars": 1309,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -20677,7 +20677,7 @@
             "open_issues": 62,
             "owner": "ragunathjawahar",
             "repo": "android-saripaar",
-            "stars": 3184,
+            "stars": 3183,
             "topics": [
               "android",
               "java"
@@ -21386,7 +21386,7 @@
             "open_issues": 81,
             "owner": "saeedsh92",
             "repo": "Banner-Slider",
-            "stars": 487,
+            "stars": 486,
             "topics": [
               "android",
               "banner-slider",
@@ -21598,7 +21598,7 @@
             "open_issues": 646,
             "owner": "TeamAmaze",
             "repo": "AmazeFileManager",
-            "stars": 6486,
+            "stars": 6487,
             "topics": [
               "android",
               "fdroid",
@@ -23576,7 +23576,7 @@
             "open_issues": 0,
             "owner": "deano2390",
             "repo": "MaterialShowcaseView",
-            "stars": 2700,
+            "stars": 2699,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -24700,7 +24700,7 @@
             "open_issues": 51,
             "owner": "ISchwarz23",
             "repo": "SortableTableView",
-            "stars": 1050,
+            "stars": 1049,
             "topics": [
               "android",
               "android-library",
@@ -26174,7 +26174,7 @@
             "open_issues": 51,
             "owner": "ISchwarz23",
             "repo": "SortableTableView",
-            "stars": 1050,
+            "stars": 1049,
             "topics": [
               "android",
               "android-library",
@@ -27083,7 +27083,7 @@
             "open_issues": 24,
             "owner": "tiagohm",
             "repo": "MarkdownView",
-            "stars": 1050,
+            "stars": 1051,
             "topics": [
               "android-library",
               "markdown",
@@ -27404,7 +27404,7 @@
             "id": 80179724,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T09:18:15Z",
+            "last_commit": "2026-11-28T09:47:43Z",
             "open_issues": 117,
             "owner": "meta",
             "repo": "litho",
@@ -27880,7 +27880,7 @@
             "open_issues": 14,
             "owner": "FabianTerhorst",
             "repo": "Isometric",
-            "stars": 1124,
+            "stars": 1125,
             "topics": [
               "android",
               "isometric",
@@ -29809,7 +29809,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T14:20:40.706Z",
+    "last_updated": "2026-11-28T13:36:42.257Z",
     "original_repository_info": {
       "archived": false,
       "description": "安卓UI相关开源项目库汇总 ",
