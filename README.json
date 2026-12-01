@@ -15,11 +15,11 @@
             "id": 30120110,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-23T21:04:11Z",
+            "last_commit": "2026-11-30T21:04:26Z",
             "open_issues": 11,
             "owner": "mikepenz",
             "repo": "MaterialDrawer",
-            "stars": 11645,
+            "stars": 11646,
             "topics": [
               "android",
               "android-development",
@@ -321,7 +321,7 @@
             "open_issues": 27,
             "owner": "sergejsha",
             "repo": "pinned-section-listview",
-            "stars": 2563,
+            "stars": 2562,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -578,7 +578,7 @@
             "open_issues": 70,
             "owner": "Justson",
             "repo": "AgentWeb",
-            "stars": 9440,
+            "stars": 9439,
             "topics": [
               "agentweb-android-webview",
               "android-webview",
@@ -633,7 +633,7 @@
             "open_issues": 19,
             "owner": "JackyAndroid",
             "repo": "AndroidChromium",
-            "stars": 3144,
+            "stars": 3143,
             "topics": [
               "android",
               "chrome",
@@ -825,7 +825,7 @@
             "open_issues": 0,
             "owner": "zagum",
             "repo": "Android-SwitchIcon",
-            "stars": 2307,
+            "stars": 2306,
             "topics": [
               "android",
               "icons",
@@ -1166,7 +1166,7 @@
             "open_issues": 5,
             "owner": "cctanfujun",
             "repo": "ProgressRoundButton",
-            "stars": 875,
+            "stars": 874,
             "topics": [
               "android",
               "gradient"
@@ -1925,7 +1925,7 @@
             "open_issues": 75,
             "owner": "HarlonWang",
             "repo": "AVLoadingIndicatorView",
-            "stars": 9736,
+            "stars": 9735,
             "topics": [
               "android",
               "animation",
@@ -2089,7 +2089,7 @@
             "open_issues": 4,
             "owner": "akexorcist",
             "repo": "round-corner-progress-bar",
-            "stars": 2608,
+            "stars": 2607,
             "topics": [
               "android",
               "android-library",
@@ -3516,7 +3516,7 @@
             "open_issues": 369,
             "owner": "H07000223",
             "repo": "FlycoTabLayout",
-            "stars": 11075,
+            "stars": 11074,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -3537,7 +3537,7 @@
             "open_issues": 187,
             "owner": "hackware1993",
             "repo": "MagicIndicator",
-            "stars": 9781,
+            "stars": 9780,
             "topics": [
               "indicator",
               "pagerslidingtabstrip",
@@ -3777,10 +3777,10 @@
             "language": null,
             "license": "Apache-2.0",
             "last_commit": "2026-10-23T02:18:57Z",
-            "open_issues": 428,
+            "open_issues": 430,
             "owner": "google",
             "repo": "material-design-icons",
-            "stars": 54395,
+            "stars": 54401,
             "topics": [
               "android",
               "icons",
@@ -3872,7 +3872,7 @@
             "open_issues": 12,
             "owner": "code-mc",
             "repo": "material-icon-lib",
-            "stars": 2245,
+            "stars": 2246,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -4005,7 +4005,7 @@
             "open_issues": 114,
             "owner": "lcodecorex",
             "repo": "TwinklingRefreshLayout",
-            "stars": 3969,
+            "stars": 3968,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -4843,7 +4843,7 @@
             "open_issues": 57,
             "owner": "Devlight",
             "repo": "InfiniteCycleViewPager",
-            "stars": 5671,
+            "stars": 5670,
             "topics": [
               "android",
               "cards",
@@ -4899,7 +4899,7 @@
             "open_issues": 56,
             "owner": "romandanylyk",
             "repo": "PageIndicatorView",
-            "stars": 4608,
+            "stars": 4607,
             "topics": [
               "android",
               "pageindicatorview",
@@ -5617,7 +5617,7 @@
             "open_issues": 292,
             "owner": "lecho",
             "repo": "hellocharts-android",
-            "stars": 7556,
+            "stars": 7555,
             "topics": [
               "android",
               "chart"
@@ -5641,7 +5641,7 @@
             "open_issues": 35,
             "owner": "diogobernardino",
             "repo": "williamchart",
-            "stars": 5088,
+            "stars": 5087,
             "topics": [
               "android",
               "android-library",
@@ -6133,7 +6133,7 @@
             "open_issues": 17,
             "owner": "Hitomis",
             "repo": "CircleMenu",
-            "stars": 949,
+            "stars": 948,
             "topics": [
               "android",
               "circle-menu",
@@ -6246,7 +6246,7 @@
             "open_issues": 1,
             "owner": "Hitomis",
             "repo": "ThumbnailMenu",
-            "stars": 450,
+            "stars": 449,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -6436,7 +6436,7 @@
             "open_issues": 95,
             "owner": "oguzbilgener",
             "repo": "CircularFloatingActionMenu",
-            "stars": 2715,
+            "stars": 2714,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -6630,7 +6630,7 @@
             "open_issues": 1,
             "owner": "xue5455",
             "repo": "SmartMenu",
-            "stars": 196,
+            "stars": 195,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -6759,7 +6759,7 @@
             "open_issues": 3,
             "owner": "litao0621",
             "repo": "NiftyDialogEffects",
-            "stars": 2450,
+            "stars": 2449,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -7279,7 +7279,7 @@
             "open_issues": 5,
             "owner": "qyxxjd",
             "repo": "MultipleStatusView",
-            "stars": 1668,
+            "stars": 1667,
             "topics": [
               "android",
               "custom-view",
@@ -8364,7 +8364,7 @@
             "open_issues": 194,
             "owner": "h6ah4i",
             "repo": "android-advancedrecyclerview",
-            "stars": 5305,
+            "stars": 5304,
             "topics": [
               "android",
               "drag-and-drop",
@@ -8441,7 +8441,7 @@
             "open_issues": 20,
             "owner": "sharish",
             "repo": "ShimmerRecyclerView",
-            "stars": 3995,
+            "stars": 3994,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -8574,7 +8574,7 @@
             "open_issues": 15,
             "owner": "huazhiyuan2008",
             "repo": "RecyclerViewCardGallery",
-            "stars": 2614,
+            "stars": 2613,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -8684,7 +8684,7 @@
             "open_issues": 3,
             "owner": "afollestad",
             "repo": "drag-select-recyclerview",
-            "stars": 1977,
+            "stars": 1976,
             "topics": [
               "android",
               "androidx",
@@ -8756,7 +8756,7 @@
             "open_issues": 17,
             "owner": "timusus",
             "repo": "RecyclerView-FastScroll",
-            "stars": 1401,
+            "stars": 1400,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -9028,7 +9028,7 @@
             "open_issues": 4,
             "owner": "L4Digital",
             "repo": "FastScroll",
-            "stars": 904,
+            "stars": 903,
             "topics": [
               "android",
               "fastscroll",
@@ -9305,7 +9305,7 @@
             "open_issues": 8,
             "owner": "MFlisar",
             "repo": "DragSelectRecyclerView",
-            "stars": 416,
+            "stars": 415,
             "topics": [
               "drag",
               "recyclerview",
@@ -9815,7 +9815,7 @@
             "open_issues": 15,
             "owner": "huazhiyuan2008",
             "repo": "RecyclerViewCardGallery",
-            "stars": 2614,
+            "stars": 2613,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -10519,7 +10519,7 @@
             "open_issues": 132,
             "owner": "google",
             "repo": "flexbox-layout",
-            "stars": 18264,
+            "stars": 18265,
             "topics": [
               "android",
               "android-library",
@@ -10762,7 +10762,7 @@
             "open_issues": 66,
             "owner": "AAkira",
             "repo": "ExpandableLayout",
-            "stars": 1652,
+            "stars": 1651,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -10814,7 +10814,7 @@
             "id": 72580689,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-12T06:51:24Z",
+            "last_commit": "2026-12-01T08:52:32Z",
             "open_issues": 2,
             "owner": "meta",
             "repo": "TextLayoutBuilder",
@@ -11630,7 +11630,7 @@
             "open_issues": 436,
             "owner": "Bigkoo",
             "repo": "Android-PickerView",
-            "stars": 13408,
+            "stars": 13407,
             "topics": [
               "android-pickerview",
               "datepicker",
@@ -11694,7 +11694,7 @@
             "open_issues": 44,
             "owner": "zaaach",
             "repo": "CityPicker",
-            "stars": 3117,
+            "stars": 3116,
             "topics": [
               "city",
               "indexbar",
@@ -11720,7 +11720,7 @@
             "open_issues": 92,
             "owner": "DroidNinja",
             "repo": "Android-FilePicker",
-            "stars": 2695,
+            "stars": 2694,
             "topics": [
               "android",
               "android-filepicker",
@@ -12594,7 +12594,7 @@
             "open_issues": 458,
             "owner": "huanghaibin-dev",
             "repo": "CalendarView",
-            "stars": 9418,
+            "stars": 9419,
             "topics": [
               "android",
               "calendar",
@@ -12623,7 +12623,7 @@
             "open_issues": 252,
             "owner": "prolificinteractive",
             "repo": "material-calendarview",
-            "stars": 5889,
+            "stars": 5888,
             "topics": [
               "android",
               "calendar",
@@ -13760,7 +13760,7 @@
             "open_issues": 49,
             "owner": "davemorrissey",
             "repo": "subsampling-scale-image-view",
-            "stars": 8009,
+            "stars": 8008,
             "topics": [
               "android",
               "android-lib",
@@ -13813,7 +13813,7 @@
             "open_issues": 8,
             "owner": "yingLanNull",
             "repo": "ShadowImageView",
-            "stars": 2611,
+            "stars": 2610,
             "topics": [
               "android",
               "image",
@@ -13883,7 +13883,7 @@
             "open_issues": 13,
             "owner": "lopspower",
             "repo": "CircularImageView",
-            "stars": 1957,
+            "stars": 1956,
             "topics": [
               "android",
               "circularimageview"
@@ -13907,7 +13907,7 @@
             "open_issues": 38,
             "owner": "stfalcon-studio",
             "repo": "FrescoImageViewer",
-            "stars": 1804,
+            "stars": 1803,
             "topics": [
               "android-library",
               "fresco",
@@ -14647,7 +14647,7 @@
             "open_issues": 132,
             "owner": "stfalcon-studio",
             "repo": "ChatKit",
-            "stars": 3719,
+            "stars": 3720,
             "topics": [
               "android",
               "android-library",
@@ -14881,11 +14881,11 @@
             "id": 36814724,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T10:14:22Z",
+            "last_commit": "2026-11-30T20:30:47Z",
             "open_issues": 42,
             "owner": "AppIntro",
             "repo": "AppIntro",
-            "stars": 10564,
+            "stars": 10567,
             "topics": [
               "appintro",
               "custom-slides",
@@ -15287,11 +15287,11 @@
             "id": 11267509,
             "language": "Java",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-26T08:56:57Z",
+            "last_commit": "2026-12-01T22:55:12Z",
             "open_issues": 698,
             "owner": "bumptech",
             "repo": "glide",
-            "stars": 34999,
+            "stars": 34996,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -15330,10 +15330,10 @@
             "language": "Kotlin",
             "license": "Apache-2.0",
             "last_commit": "2024-11-06T03:35:18Z",
-            "open_issues": 211,
+            "open_issues": 208,
             "owner": "square",
             "repo": "picasso",
-            "stars": 18752,
+            "stars": 18753,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -15350,7 +15350,7 @@
             "id": 31533997,
             "language": "Kotlin",
             "license": "MIT",
-            "last_commit": "2026-11-26T16:36:21Z",
+            "last_commit": "2026-12-01T22:17:42Z",
             "open_issues": 266,
             "owner": "meta",
             "repo": "fresco",
@@ -15375,7 +15375,7 @@
             "open_issues": 459,
             "owner": "nostra13",
             "repo": "Android-Universal-Image-Loader",
-            "stars": 16784,
+            "stars": 16783,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -15396,7 +15396,7 @@
             "open_issues": 6,
             "owner": "hdodenhof",
             "repo": "CircleImageView",
-            "stars": 14457,
+            "stars": 14456,
             "topics": [
               "android",
               "imageview",
@@ -15421,7 +15421,7 @@
             "open_issues": 584,
             "owner": "LuckSiege",
             "repo": "PictureSelector",
-            "stars": 13573,
+            "stars": 13571,
             "topics": [
               "android",
               "android-image-selector",
@@ -15457,7 +15457,7 @@
             "open_issues": 463,
             "owner": "zhihu",
             "repo": "Matisse",
-            "stars": 12489,
+            "stars": 12490,
             "topics": [
               "android",
               "android-image-picker",
@@ -15514,7 +15514,7 @@
             "open_issues": 57,
             "owner": "wasabeef",
             "repo": "glide-transformations",
-            "stars": 9864,
+            "stars": 9862,
             "topics": [
               "android",
               "android-library",
@@ -15806,7 +15806,7 @@
             "open_issues": 30,
             "owner": "Hitomis",
             "repo": "transferee",
-            "stars": 2711,
+            "stars": 2710,
             "topics": [
               "android",
               "draggable",
@@ -15865,7 +15865,7 @@
             "open_issues": 94,
             "owner": "bm-x",
             "repo": "PhotoView",
-            "stars": 2614,
+            "stars": 2613,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -15997,7 +15997,7 @@
             "open_issues": 89,
             "owner": "bingoogolapple",
             "repo": "BGAPhotoPicker-Android",
-            "stars": 2239,
+            "stars": 2238,
             "topics": [
               "androidx",
               "photo-picker",
@@ -16130,7 +16130,7 @@
             "open_issues": 91,
             "owner": "jkwiecien",
             "repo": "EasyImage",
-            "stars": 1779,
+            "stars": 1778,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -17476,7 +17476,7 @@
             "open_issues": 53,
             "owner": "qstumn",
             "repo": "BadgeView",
-            "stars": 3951,
+            "stars": 3950,
             "topics": [
               "badge",
               "badgeview",
@@ -17748,7 +17748,7 @@
             "open_issues": 22,
             "owner": "sujithkanna",
             "repo": "SmileyRating",
-            "stars": 1088,
+            "stars": 1089,
             "topics": [
               "android",
               "canvas",
@@ -17889,7 +17889,7 @@
             "open_issues": 177,
             "owner": "ksoichiro",
             "repo": "Android-ObservableScrollView",
-            "stars": 9602,
+            "stars": 9603,
             "topics": [
               "android",
               "android-library",
@@ -17962,7 +17962,7 @@
             "open_issues": 19,
             "owner": "yingLanNull",
             "repo": "ScrollLayout",
-            "stars": 791,
+            "stars": 792,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -18606,7 +18606,7 @@
             "open_issues": 38,
             "owner": "Oleg-Beloy",
             "repo": "ChipsLayoutManager",
-            "stars": 3269,
+            "stars": 3268,
             "topics": [
               "android",
               "layoutmanager",
@@ -18970,7 +18970,7 @@
             "open_issues": 45,
             "owner": "Manabu-GT",
             "repo": "ExpandableTextView",
-            "stars": 4052,
+            "stars": 4050,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -18991,7 +18991,7 @@
             "open_issues": 136,
             "owner": "zzhoujay",
             "repo": "RichText",
-            "stars": 3954,
+            "stars": 3953,
             "topics": [
               "android",
               "gif",
@@ -19019,7 +19019,7 @@
             "open_issues": 24,
             "owner": "lygttpod",
             "repo": "SuperTextView",
-            "stars": 3749,
+            "stars": 3748,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -19040,7 +19040,7 @@
             "open_issues": 1,
             "owner": "chenBingX",
             "repo": "SuperTextView",
-            "stars": 3300,
+            "stars": 3299,
             "topics": [
               "android",
               "java",
@@ -19212,7 +19212,7 @@
             "id": 72580689,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-12T06:51:24Z",
+            "last_commit": "2026-12-01T08:52:32Z",
             "open_issues": 2,
             "owner": "meta",
             "repo": "TextLayoutBuilder",
@@ -20558,7 +20558,7 @@
             "open_issues": 300,
             "owner": "umano",
             "repo": "AndroidSlidingUpPanel",
-            "stars": 9432,
+            "stars": 9430,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -21169,7 +21169,7 @@
             "open_issues": 48,
             "owner": "youth5201314",
             "repo": "banner",
-            "stars": 12999,
+            "stars": 13000,
             "topics": [
               "androidx",
               "banner",
@@ -21296,7 +21296,7 @@
             "open_issues": 14,
             "owner": "xmuSistone",
             "repo": "AndroidPileLayout",
-            "stars": 2151,
+            "stars": 2150,
             "topics": [
               "card",
               "drag",
@@ -21594,11 +21594,11 @@
             "id": 21833183,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T04:44:41Z",
-            "open_issues": 652,
+            "last_commit": "2026-12-01T22:40:08Z",
+            "open_issues": 651,
             "owner": "TeamAmaze",
             "repo": "AmazeFileManager",
-            "stars": 6487,
+            "stars": 6488,
             "topics": [
               "android",
               "fdroid",
@@ -21669,7 +21669,7 @@
             "open_issues": 92,
             "owner": "DroidNinja",
             "repo": "Android-FilePicker",
-            "stars": 2695,
+            "stars": 2694,
             "topics": [
               "android",
               "android-filepicker",
@@ -22285,7 +22285,7 @@
             "open_issues": 68,
             "owner": "Devlight",
             "repo": "NavigationTabBar",
-            "stars": 4913,
+            "stars": 4912,
             "topics": [
               "android",
               "badge",
@@ -22688,7 +22688,7 @@
             "open_issues": 19,
             "owner": "yadav-rahul",
             "repo": "TastyToast",
-            "stars": 2003,
+            "stars": 2002,
             "topics": [
               "android",
               "android-library",
@@ -22809,7 +22809,7 @@
             "open_issues": 4,
             "owner": "HotBitmapGG",
             "repo": "CreditSesameRingView",
-            "stars": 1156,
+            "stars": 1155,
             "topics": [
               "ali-credit-sesame",
               "ring",
@@ -23148,7 +23148,7 @@
             "open_issues": 15,
             "owner": "gelitenight",
             "repo": "WaveView",
-            "stars": 1603,
+            "stars": 1604,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -23527,7 +23527,7 @@
             "open_issues": 58,
             "owner": "KeepSafe",
             "repo": "TapTargetView",
-            "stars": 5454,
+            "stars": 5453,
             "topics": [
               "android",
               "feature-discovery",
@@ -23660,7 +23660,7 @@
             "open_issues": 60,
             "owner": "janheinrichmerker",
             "repo": "material-intro",
-            "stars": 1714,
+            "stars": 1713,
             "topics": [
               "android",
               "android-library",
@@ -23917,7 +23917,7 @@
             "open_issues": 29,
             "owner": "XBeats",
             "repo": "and_swipeback",
-            "stars": 1062,
+            "stars": 1061,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -24049,7 +24049,7 @@
             "open_issues": 5,
             "owner": "smartyuge",
             "repo": "TVSample",
-            "stars": 1208,
+            "stars": 1207,
             "topics": [
               "android-tv",
               "metro-ui"
@@ -24388,7 +24388,7 @@
             "open_issues": 131,
             "owner": "gyf-dev",
             "repo": "ImmersionBar",
-            "stars": 11477,
+            "stars": 11476,
             "topics": [
               "android",
               "bar",
@@ -24419,7 +24419,7 @@
             "open_issues": 112,
             "owner": "houzi3",
             "repo": "StatusBarUtil",
-            "stars": 8723,
+            "stars": 8722,
             "topics": [
               "android",
               "statusbar",
@@ -24445,7 +24445,7 @@
             "open_issues": 0,
             "owner": "niorgai",
             "repo": "StatusBarCompat",
-            "stars": 2142,
+            "stars": 2141,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -25002,7 +25002,7 @@
             "open_issues": 4,
             "owner": "L4Digital",
             "repo": "FastScroll",
-            "stars": 904,
+            "stars": 903,
             "topics": [
               "android",
               "fastscroll",
@@ -25076,7 +25076,7 @@
             "open_issues": 8,
             "owner": "mikepenz",
             "repo": "AboutLibraries",
-            "stars": 4522,
+            "stars": 4524,
             "topics": [
               "aboutlibraries",
               "android",
@@ -25420,7 +25420,7 @@
             "open_issues": 231,
             "owner": "Clans",
             "repo": "FloatingActionButton",
-            "stars": 5170,
+            "stars": 5169,
             "topics": [
               "android",
               "floatingactionbutton"
@@ -25686,7 +25686,7 @@
             "open_issues": 78,
             "owner": "shaohui10086",
             "repo": "ShareUtil",
-            "stars": 1340,
+            "stars": 1341,
             "topics": [
               "share",
               "utils"
@@ -26271,7 +26271,7 @@
             "open_issues": 83,
             "owner": "rockerhieu",
             "repo": "emojicon",
-            "stars": 3582,
+            "stars": 3581,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -26883,7 +26883,7 @@
             "id": 82854849,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T04:41:11Z",
+            "last_commit": "2026-12-01T17:52:41Z",
             "open_issues": 34,
             "owner": "wealthfront",
             "repo": "magellan",
@@ -27083,7 +27083,7 @@
             "open_issues": 24,
             "owner": "tiagohm",
             "repo": "MarkdownView",
-            "stars": 1051,
+            "stars": 1050,
             "topics": [
               "android-library",
               "markdown",
@@ -27404,7 +27404,7 @@
             "id": 80179724,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T00:03:07Z",
+            "last_commit": "2026-12-01T19:24:55Z",
             "open_issues": 117,
             "owner": "meta",
             "repo": "litho",
@@ -27566,7 +27566,7 @@
             "open_issues": 3,
             "owner": "codeestX",
             "repo": "ENViews",
-            "stars": 1749,
+            "stars": 1748,
             "topics": [
               "android-library",
               "android-view",
@@ -27968,7 +27968,7 @@
             "open_issues": 12,
             "owner": "baoyongzhang",
             "repo": "BigBang",
-            "stars": 986,
+            "stars": 985,
             "topics": []
           },
           "first_seen": "2026-08-28T16:55:34.221Z"
@@ -29809,7 +29809,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T16:11:59.066Z",
+    "last_updated": "2026-12-01T23:10:22.583Z",
     "original_repository_info": {
       "archived": false,
       "description": "安卓UI相关开源项目库汇总 ",
@@ -29821,7 +29821,7 @@
       "open_issues": 17,
       "owner": "opendigg",
       "repo": "awesome-github-android-ui",
-      "stars": 5789,
+      "stars": 5791,
       "topics": [
         "android-library",
         "android-ui",
